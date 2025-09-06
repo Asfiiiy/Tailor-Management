@@ -1,0 +1,96 @@
+
+
+/* Root Colors */
+:root {
+  --orange: rgb(0, 153, 255);
+  --brown: #36eee0;
+  --background-light: #B3D9EA;
+  --background-dark: #E3FDFD;
+  --shadow: rgba(79, 146, 209, 0.86);
+}
+
+/* General Body Styles */
+body {
+  background: linear-gradient(to right, var(--background-light), var(--background-dark));
+  /* background-color: yellow !important; */
+  color: #2A2A2A;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+/* Ensure higher specificity */
+.navbar .navbar-nav .nav-link.active {
+  background-color: #30ebc2 !important;
+  color: #f5f7fa !important;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.navbar .tie a.navbar-brand {
+  font-weight: bolder !important;
+  color: rgb(14, 13, 13);
+}
+
+.text-danger.logout-icon {
+  color: #3885dd !important;
+}
+
+
+/* Headings */
+h3 {
+  color: black;
+  font-weight: bold;
+}
+
+/* Card Design */
+.card {
+  background-color: white;
+  border: 1px solid var(--shadow);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px var(--shadow);
+  animation: fadeIn 1s ease-in-out;
+  padding: 15px;
+  margin: 15px 0;
+}
+
+/* Form Styling */
+.form-control, .form-select {
+  border: 1px solid var(--brown);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 8px var(--orange);
+}
+
+.btn-submit {
+  background-color: var(--brown);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: var(--orange);
+  transform: scale(1.05);
+}
+
+/* Table Design */
+.table thead {
+  background-color: var(--orange);
+  color: white;
+}
+
+.table tbody tr:hover {
+  background-color: var(--brown);
+  color: white;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
